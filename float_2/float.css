@@ -1,0 +1,51 @@
+body{
+    margin: auto;
+}
+
+.container{
+    width: 800px;
+    height: 1150px;
+    margin: auto;
+    border: 5px solid black;
+    padding: 5px;
+}
+
+.one{
+    width: 800px;
+    height: 50px;
+    background-color: black
+}
+
+.two{
+    width: 800px;
+    height: 250px;
+    background-color: rgb(127, 179, 228);
+}
+
+.three{
+    float: left;
+    width: 150px;
+    height: 800px;
+    background-color: gray;
+}
+
+.four{
+    float: left;
+    width: 450px;
+    height: 800px;
+    background-color: beige;
+}
+
+.five{
+    float: right;
+    width: 200px;
+    height: 800px;
+    background-color: gray;
+}
+
+.six{
+    float: inline-end;
+    width: 800px;
+    height: 50px;
+    background-color: black
+}

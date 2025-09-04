@@ -1,0 +1,32 @@
+body{
+    margin: auto;
+}
+
+.container{
+    width: 800px;
+    height: 500px;
+    margin: auto;
+    border: 5px solid black;
+    padding: 5px;
+}
+
+.left{
+    float: right;
+    width: 150px;
+    height: 500px;
+    background-color: red;
+}
+
+.center{
+    float: right;
+    width: 500px;
+    height: 500px;
+    background-color: blue;
+}
+
+.right{
+    float: left;
+    width: 150px;
+    height: 500px;
+    background-color: green;
+}

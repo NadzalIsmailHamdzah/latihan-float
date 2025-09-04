@@ -1,0 +1,65 @@
+body{
+    margin: auto;
+}
+
+.container{
+    width: 1000px;
+    height: 1200px;
+    margin: auto;
+    border: 5px solid black;
+    padding: 5px;
+}
+
+.one{
+    width: 1000px;
+    height: 50px;
+    background-color: rgb(119, 142, 163);
+}
+
+.two{
+    width: 1000px;
+    height: 300px;
+    background-color: rgb(216, 216, 173);
+}
+
+.three{
+    float: left;
+    width: 250px;
+    height: 250px;
+    background-color: yellow;
+}
+
+.four{
+    float: left;
+    width: 250px;
+    height: 250px;
+    background-color: rgb(138, 97, 59);
+}
+
+.five{
+    float: left;
+    width: 250px;
+    height: 250px;
+    background-color: rgb(50, 50, 199);
+}
+
+.six{
+    float: left;
+    width: 250px;
+    height: 250px;
+    background-color: rgb(42, 97, 42);
+}
+
+.seven{
+    float: inline-end;
+    width: 1000px;
+    height: 550px;
+    background-color: rgb(119, 142, 163);
+}
+
+.eight{
+    float: inline-end;
+    width: 1000px;
+    height: 50px;
+    background-color: rgb(97, 133, 167);
+}
